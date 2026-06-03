@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F801A97-66D5-4473-AAC3-4321EC825ED4}|Infrastructure\\Presentation\\Presentation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\infrastructure\\presentation\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F801A97-66D5-4473-AAC3-4321EC825ED4}|Infrastructure\\Presentation\\Presentation.csproj|solutionrelative:infrastructure\\presentation\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E3381C9-EC2D-48A7-97F2-9A9C07E2FA0C}|Store.Api\\Store.Api.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\store.api\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E3381C9-EC2D-48A7-97F2-9A9C07E2FA0C}|Store.Api\\Store.Api.csproj|solutionrelative:store.api\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E3381C9-EC2D-48A7-97F2-9A9C07E2FA0C}|Store.Api\\Store.Api.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\store.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E3381C9-EC2D-48A7-97F2-9A9C07E2FA0C}|Store.Api\\Store.Api.csproj|solutionrelative:store.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91A00D4F-E860-4F45-AF00-A16E7368F642}|Infrastructure\\Persistance\\Persistance.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\infrastructure\\persistance\\infrastructureservicesregisteration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91A00D4F-E860-4F45-AF00-A16E7368F642}|Infrastructure\\Persistance\\Persistance.csproj|solutionrelative:infrastructure\\persistance\\infrastructureservicesregisteration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D9E4E6-E832-4EEC-8587-47F998FEC296}|Core\\Services\\Services.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\core\\services\\applicationservicesregisteration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D9E4E6-E832-4EEC-8587-47F998FEC296}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\applicationservicesregisteration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Infrastructure\\Presentation\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presentation\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Infrastructure\\Presentation\\ProductsController.cs",
+              "RelativeToolTip": "Infrastructure\\Presentation\\ProductsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAYwDoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T08:13:04.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Store.Api\\Extensions\\Extensions.cs",
+              "RelativeDocumentMoniker": "Store.Api\\Extensions\\Extensions.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Store.Api\\Extensions\\Extensions.cs",
+              "RelativeToolTip": "Store.Api\\Extensions\\Extensions.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwv2QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:44:48.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationServicesRegisteration.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Core\\Services\\ApplicationServicesRegisteration.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\ApplicationServicesRegisteration.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Core\\Services\\ApplicationServicesRegisteration.cs",
+              "RelativeToolTip": "Core\\Services\\ApplicationServicesRegisteration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:54:26.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Store.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Store.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Store.Api\\Program.cs",
+              "RelativeToolTip": "Store.Api\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:50:54.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InfrastructureServicesRegisteration.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Infrastructure\\Persistance\\InfrastructureServicesRegisteration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\InfrastructureServicesRegisteration.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Infrastructure\\Persistance\\InfrastructureServicesRegisteration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\InfrastructureServicesRegisteration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:50:02.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1115,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

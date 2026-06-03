@@ -1,0 +1,17 @@
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Presentation.deps.json
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Presentation.dll
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Presentation.pdb
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Services.Abstractions.dll
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Shared.dll
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Services.Abstractions.pdb
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\bin\Debug\net8.0\Shared.pdb
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.csproj.AssemblyReference.cache
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.AssemblyInfoInputs.cache
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.AssemblyInfo.cs
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.csproj.CoreCompileInputs.cache
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presenta.BC777DBE.Up2Date
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.dll
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\refint\Presentation.dll
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\Presentation.pdb
+C:\Users\abdow\OneDrive\Desktop\projects\7-0-Api-Ahmed Amin\Infrastructure\Presentation\obj\Debug\net8.0\ref\Presentation.dll

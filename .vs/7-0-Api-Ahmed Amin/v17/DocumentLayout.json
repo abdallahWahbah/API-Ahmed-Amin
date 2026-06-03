@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03693FBF-1531-407B-92EA-5CAB69BE47C2}|Core\\Domain\\Domain.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\core\\domain\\models\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03693FBF-1531-407B-92EA-5CAB69BE47C2}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\models\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03693FBF-1531-407B-92EA-5CAB69BE47C2}|Core\\Domain\\Domain.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\7-0-api-ahmed amin\\core\\domain\\models\\identity\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03693FBF-1531-407B-92EA-5CAB69BE47C2}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\models\\identity\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Core\\Domain\\Models\\Identity\\AppUser.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Models\\Identity\\AppUser.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Core\\Domain\\Models\\Identity\\AppUser.cs",
+              "RelativeToolTip": "Core\\Domain\\Models\\Identity\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T13:18:19.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Core\\Domain\\Models\\Identity\\Address.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Models\\Identity\\Address.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\7-0-Api-Ahmed Amin\\Core\\Domain\\Models\\Identity\\Address.cs",
+              "RelativeToolTip": "Core\\Domain\\Models\\Identity\\Address.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T13:18:14.181Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1115,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
